@@ -1,0 +1,45 @@
+#brute-force logic
+
+# def fix_broken_expression(expr):
+#     if len(expr) < 1 or len(expr) > 25:
+#         return []
+#     result = set()
+#     def generate_all(index, current_path):
+#         if index == len(expr):
+#             result.add(current_path)
+#             return
+#         generate_all(index + 1, current_path + expr[index])
+#         generate_all(index + 1, current_path)
+# 
+#     generate_all(0, "")
+# 
+#     def is_valid(s):
+#         balance = 0
+#         for char in s:
+#             if char == '(':
+#                 balance += 1
+#             elif char == ')':
+#                 balance -= 1
+#             if balance < 0:
+#                 return False
+#         return balance == 0
+#     valid_strings = []
+#     for s in result:
+#         if is_valid(s):
+#             valid_strings.append(s)
+# 
+#     if not valid_strings:
+#         return [""]
+# 
+#     max_len = max(len(s) for s in valid_strings)
+#     longest_valid = set()
+#     for s in valid_strings:
+#         if len(s) == max_len:
+#             longest_valid.add(s)
+# 
+#     return list(longest_valid)
+# 
+# expr = "()())()"
+# print("Input :", expr)
+# valid_strings = fix_broken_expression(expr)
+# print("Output ( for valid strings ):",valid_strings)

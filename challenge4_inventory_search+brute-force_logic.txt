@@ -1,0 +1,30 @@
+#brute-force logic
+
+# def inventory_search(array, k):
+#     low = 0
+#     high = len(array) - 1
+#     item=array[k-1]
+#     while low <= high:
+#         mid = (high + low) // 2
+#         if array[mid] == item:
+#             return array[mid]
+#         elif item<array[mid]:
+#             high = mid - 1
+#         else:
+#             low = mid + 1
+#
+# matrix=[[1, 5, 9], [10, 11, 13], [12, 13, 15]]
+# r=len(matrix)
+# c=len(matrix[0])
+# print("Matrix:", matrix)
+# sorted_matrix = []
+# for i in range(r):
+#     for j in range(c):
+#         sorted_matrix.append(matrix[i][j])
+# sorted_matrix.sort()
+# print("Sorted view list:", sorted_matrix)
+# inv_srch=inventory_search(sorted_matrix,k=8)
+#
+# print("kth smallest value:", inv_srch)
+
+

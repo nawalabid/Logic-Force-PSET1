@@ -1,0 +1,26 @@
+#brute-froce logic
+
+# def contribution_multiplier(contributions=[1,2,3,4]):
+#     print("\nInput: contributions = ",contributions)
+#     n = len(contributions)
+#     impact = [1] * n
+#
+#     for member in range(n):
+#         # Elements to the left
+#         l1 = contributions[0:member]
+#         product_left = 1
+#         for i in l1:
+#             product_left *= i
+#
+#         # Elements to the right
+#         l2 = contributions[member+1:]
+#         product_right = 1
+#         for i in l2:
+#             product_right *= i
+#
+#         # Product of all except self
+#         impact[member] = product_left*product_right
+#
+#     print("Impact:", impact)
+#
+# contribution_multiplier()

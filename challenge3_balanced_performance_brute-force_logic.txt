@@ -1,0 +1,34 @@
+#brute_force logic
+
+# def balanced_performance_score(scoresA, scoresB):
+#     m = len(scoresA)
+#     n = len(scoresB)
+#     t = m + n
+#     count = 0
+#     median_values = []
+#
+#     combined = scoresA + scoresB
+#     combined.sort()
+#
+#     if t % 2 != 0:
+#         middle1 = middle2 = (t // 2)
+#     else:
+#         middle1 = (t // 2) - 1
+#         middle2 = (t // 2)
+#
+#     median_values.append(combined[middle1])
+#     if middle1 != middle2:
+#         median_values.append(combined[middle2])
+#
+#     if t % 2 == 0:
+#         median = (median_values[0] + median_values[1]) / 2
+#     else:
+#         median = median_values[0]
+#     print("Median:", float(median))
+#
+# scoresA = [1, 2]
+# scoresB = [3, 4]
+# print("ScoresA =", scoresA)
+# print("ScoresB =", scoresB)
+# balanced_performance_score(scoresA, scoresB)
+#

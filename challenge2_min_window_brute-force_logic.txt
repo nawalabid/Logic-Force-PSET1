@@ -1,0 +1,31 @@
+#brute-force logic
+
+# def password_recovery(log, pattern):
+#     from collections import Counter
+#     m = len(log)
+#     n = len(pattern)
+#     pattern_freq = Counter(pattern)
+#
+#     for length in range(n, m + 1):
+#         for i in range(m - length + 1):
+#             sub = log[i:i+length]
+#             sub_freq = Counter(sub)
+#             valid = True
+#             for ch in pattern_freq:
+#                 if sub_freq.get(ch, 0) < pattern_freq[ch]:
+#                     valid = False
+#                     break
+#             if valid:
+#                 return sub
+#     return ""
+#
+# log = "ADOBECODEBANC"
+# pattern = "ABC"
+# print("log:", log)
+# print("pattern:", pattern)
+#
+# recovered_pattern = password_recovery(log, pattern)
+# if recovered_pattern == "":
+#     print('The smallest continuous substring is: ""')
+# else:
+#     print("The smallest continuous substring is:", recovered_pattern)
